@@ -274,6 +274,12 @@ no agent or model call. Offline copies of the
 [PDF](examples/creation/report.pdf) are also checked in. Download the HTML files
 and open them locally; GitHub's file viewer does not run the player.
 
+
+
+## AgentSON interoperability
+
+Agent Session Insights remains an independent offline consumer of portable evidence. See [the AgentSON Core integration contract](docs/AGENTSON_INTEGRATION.md); no AgentSON Platform account or hosted service is required.
+
 ## Development and publishing
 
 See the [maintainer guide](https://github.com/markrussinovich/agent-session-insights/blob/main/MAINTAINING.md)
